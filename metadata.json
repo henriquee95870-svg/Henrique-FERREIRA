@@ -1,0 +1,6 @@
+{
+  "name": "Henrique Ferreira — Assistante Vocale",
+  "description": "Assistante vocale professionnelle multilingue de Henrique Ferreira, étudiant en Master en Ingénierie d'Affaires à l'ESCE.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
